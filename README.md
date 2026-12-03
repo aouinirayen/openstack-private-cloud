@@ -99,5 +99,6 @@ This is the SaaS layer of the project — a working application delivered on the
 
 ---
 ## Proud of what we achieved together
+A huge thank you to my amazing teammates for their dedication, collaboration, and hard work throughout this journey 
 Team Members : Roudayna Sassi | Cyrine Merei | Slaimia Ayhem  | Kacem Benbrahim | Bouderbala Med Amine | Rayen Aouini
 
