@@ -98,8 +98,6 @@ This is the SaaS layer of the project — a working application delivered on the
 - Debugged deployment issues across nodes using logs and CLI tools.
 
 ---
+## Proud of what we achieved together
+Team Members : Roudayna Sassi | Cyrine Merei | Slaimia Ayhem  | Kacem Benbrahim | Bouderbala Med Amine | Rayen Aouini
 
-## Author
-
-**Rayen Aouini** — Cloud & DevOps Engineering Student
-[LinkedIn](https://linkedin.com/in/aouinirayen) · [GitHub](https://github.com/aouinirayen)
